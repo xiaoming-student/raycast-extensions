@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Add FeedMCP MCP Server] - {PR_MERGE_DATE}
+
+- Add FeedMCP to the official registry: read-only public posts, comments, creators, ad libraries, and search trends across 21 global and Chinese platforms (193 endpoints: Xiaohongshu + PGY, Douyin + Xingtu & Ocean Engine Index, WeChat Official Accounts/Channels/Search, Weibo, Bilibili, Zhihu, Kuaishou, TikTok, YouTube, Instagram, X, Reddit, LinkedIn, Meta/Google Ads). Four tools (`find`, `describe`, `call`, `account`) with free discovery, hosted Streamable HTTP at https://api.feedmcp.com/mcp with OAuth 2.1 (PKCE + DCR) or Bearer API key, direct HTTP in Raycast and `mcp-remote` fallback for other clients.
+
 ## [Add FinHot MCP Server] - 2026-12-06
 
 - Add FinHot to the official registry: bilingual China and global financial market intelligence with clustered market-moving stories, hot topics, curated updates, daily and weekly briefs, and primary filing and financial wire search. 7 read-only tools. Hosted Streamable HTTP server at https://finhot.wangdada8208.xyz/api/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; no sign-in, no API key.
